@@ -1,7 +1,7 @@
 {
   "name": "k8s-using-pulumi",
   "devDependencies": {
-    "@types/node": "^8.0.0"
+    "@types/node": "8.10.66"
   },
   "dependencies": {
     "@pulumi/pulumi": "latest",
